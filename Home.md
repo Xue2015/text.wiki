@@ -2,3 +2,6 @@ http://nos.netease.com/knowledge/4dae0a7d-c093-46db-8ef8-ad1e2232ea85?download=B
 
 
 https://www.hotel60.com/docs/display/PRO14S/OSGi+Infrastructure+Configuration
+
+
+http://yihongwei.com/2016/01/btrace-practice/
