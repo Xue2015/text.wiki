@@ -4,3 +4,4 @@ http://pan.baidu.com/s/1c0An90c
 
 https://chubuntu.com/questions/7609/cannot-boot-because-kernel-panic-not-syncing-attempted-to-kill-init.html
 https://community.netapp.com/t5/VMware-Solutions-Discussions/VSC-7-1-with-vSphere-6-7/td-p/139820/page/8
+http://www.voidcn.com/article/p-rtpgfxjd-bkp.html
