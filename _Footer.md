@@ -6,3 +6,4 @@ https://chubuntu.com/questions/7609/cannot-boot-because-kernel-panic-not-syncing
 https://community.netapp.com/t5/VMware-Solutions-Discussions/VSC-7-1-with-vSphere-6-7/td-p/139820/page/8
 http://www.voidcn.com/article/p-rtpgfxjd-bkp.html
 https://www.zhihu.com/question/24023611
+https://www.jianshu.com/p/746a7a99e739
