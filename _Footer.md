@@ -11,3 +11,4 @@ https://www.jianshu.com/p/746a7a99e739
 https://www.jetbrains.com/upsource/download/#section=linux
 
 https://www.jetbrains.com/help/upsource/creating-a-project-advanced.html
+upsource head not found,make sure the default branch exist
