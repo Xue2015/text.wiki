@@ -7,3 +7,5 @@ https://community.netapp.com/t5/VMware-Solutions-Discussions/VSC-7-1-with-vSpher
 http://www.voidcn.com/article/p-rtpgfxjd-bkp.html
 https://www.zhihu.com/question/24023611
 https://www.jianshu.com/p/746a7a99e739
+
+https://www.jetbrains.com/upsource/download/#section=linux
