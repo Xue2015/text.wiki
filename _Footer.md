@@ -13,3 +13,4 @@ https://www.jetbrains.com/upsource/download/#section=linux
 https://www.jetbrains.com/help/upsource/creating-a-project-advanced.html
 upsource head not found,make sure the default branch exist
 https://ask.helplib.com/others/post_13127027
+https://karaf.apache.org/manual/latest/provisioning
