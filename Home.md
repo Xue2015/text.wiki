@@ -7,3 +7,4 @@ https://www.hotel60.com/docs/display/PRO14S/OSGi+Infrastructure+Configuration
 http://yihongwei.com/2016/01/btrace-practice/
 
 https://www.jianshu.com/p/6d573e42310a
+https://juejin.im/entry/5a55c7976fb9a01cba42786f
