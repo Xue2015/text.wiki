@@ -19,3 +19,6 @@ https://www.jianshu.com/p/25e959037eed
 https://zhuanlan.zhihu.com/p/25338216
 https://www.zhihu.com/question/263920607
 https://www.eclipse.org/downloads/download.php?file=/mat/1.8.1/rcp/MemoryAnalyzer-1.8.1.20180910-win32.win32.x86_64.zip
+
+
+https://www.jianshu.com/p/26ecd927bdf7
