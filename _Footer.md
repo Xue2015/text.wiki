@@ -15,7 +15,7 @@ upsource head not found,make sure the default branch exist
 https://ask.helplib.com/others/post_13127027
 https://karaf.apache.org/manual/latest/provisioning
 https://www.jianshu.com/p/25e959037eed
-https://zhuanlan.zhihu.com/p/41731412
+http://sdntutorials.com/opendaylight-and-osgi/
 
 https://zhuanlan.zhihu.com/p/25338216
 https://www.zhihu.com/question/263920607
@@ -23,7 +23,3 @@ https://www.eclipse.org/downloads/download.php?file=/mat/1.8.1/rcp/MemoryAnalyze
 
 
 https://www.jianshu.com/p/26ecd927bdf7
-
-
-
-https://zhuanlan.zhihu.com/p/41731412
