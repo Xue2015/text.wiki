@@ -23,3 +23,7 @@ https://www.eclipse.org/downloads/download.php?file=/mat/1.8.1/rcp/MemoryAnalyze
 
 
 https://www.jianshu.com/p/26ecd927bdf7
+
+
+
+https://zhuanlan.zhihu.com/p/41731412
