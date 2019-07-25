@@ -29,3 +29,4 @@ http://sdntutorials.com/opendaylight-and-osgi/
 https://www.zhihu.com/question/20314377
 https://walterlv.com/post/reentrancy-in-async-method.html
 https://juejin.im/entry/5c5e8df46fb9a049fd104e10
+https://jaesonchen.iteye.com/blog/2342761
