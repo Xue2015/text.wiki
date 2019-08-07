@@ -44,3 +44,6 @@ https://sdnlab.com/community/article/category-odl
 https://cloud.tencent.com/developer/article/1077813
 
 http://rennesong.com/2019/05/20/opendaylight-dev/
+
+
+http://ruanweizhang.cn/2017/06/Blueprint-in-OpenDaylight/
