@@ -60,3 +60,4 @@ https://killko.iteye.com/blog/1820388
 
 http://www.voidcn.com/article/p-quwyxugi-yb.html
 https://www.jianshu.com/p/eaa9ec09babc
+https://developer.ibm.com/wasdev/docs/getting_started_with_osgi_applications_blueprint_container2/
