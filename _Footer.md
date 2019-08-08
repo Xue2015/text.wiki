@@ -67,3 +67,6 @@ https://www.hascode.com/2012/04/wiring-made-easy-using-osgi-blueprint-and-apache
 
 
 https://www.e-learn.cn/en/node/968000
+
+
+https://jingyan.baidu.com/article/dca1fa6f042ca4f1a440522a.html
