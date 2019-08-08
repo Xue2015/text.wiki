@@ -61,3 +61,6 @@ https://www.hascode.com/2012/04/wiring-made-easy-using-osgi-blueprint-and-apache
 http://www.voidcn.com/article/p-quwyxugi-yb.html
 https://www.jianshu.com/p/eaa9ec09babc
 https://developer.ibm.com/wasdev/docs/getting_started_with_osgi_applications_blueprint_container2/
+
+
+https://www.hascode.com/2012/04/wiring-made-easy-using-osgi-blueprint-and-apache-karaf/
