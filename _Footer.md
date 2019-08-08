@@ -64,3 +64,6 @@ https://developer.ibm.com/wasdev/docs/getting_started_with_osgi_applications_blu
 
 
 https://www.hascode.com/2012/04/wiring-made-easy-using-osgi-blueprint-and-apache-karaf/
+
+
+https://www.e-learn.cn/en/node/968000
