@@ -51,7 +51,7 @@ https://killko.iteye.com/blog/1820388
 
 
 
-
+https://www.hascode.com/2012/04/wiring-made-easy-using-osgi-blueprint-and-apache-karaf/
 
 
 
