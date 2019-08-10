@@ -74,3 +74,4 @@ https://jingyan.baidu.com/article/dca1fa6f042ca4f1a440522a.html
 https://online.visual-paradigm.com/drive/#diagramlist:new=ClassDiagram
 
 http://en.wikibooks.org/wiki/Java_Programming/Design_Patterns
+http://en.wikipedia.org/wiki/Design_pattern_(computer_science)
