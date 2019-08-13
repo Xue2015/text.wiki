@@ -75,3 +75,6 @@ https://online.visual-paradigm.com/drive/#diagramlist:new=ClassDiagram
 
 http://en.wikibooks.org/wiki/Java_Programming/Design_Patterns
 http://en.wikipedia.org/wiki/Design_pattern_(computer_science)
+
+
+https://design-patterns.readthedocs.io/zh_CN/latest/read_uml.html
