@@ -78,3 +78,6 @@ http://en.wikipedia.org/wiki/Design_pattern_(computer_science)
 
 
 https://design-patterns.readthedocs.io/zh_CN/latest/read_uml.html
+
+
+https://www.jianshu.com/p/bf6ef56646e5
