@@ -1,0 +1,1 @@
+http://blog.codefx.org/java/jar-hell/
