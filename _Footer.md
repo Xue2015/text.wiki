@@ -97,3 +97,5 @@ https://tech.imdada.cn/2017/06/18/jvm-safe-exit/
 https://zhuanlan.zhihu.com/p/66312794
 
 https://www.zhihu.com/question/46681046
+
+https://www.jianshu.com/p/6096e6740ac9
